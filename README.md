@@ -1,6 +1,6 @@
 # ModeLW
 
-Local analysis of molecular structures and sequences. Python core only so far; no UI yet.
+Local analysis of molecular structures and sequences. Currently only Python analysis/calculation; no UI yet.
 
 ## Setup
 
